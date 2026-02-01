@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Large Model Files (Downloaded via setup_model.py)
+*.pt
+*.onnx
+*_openvino_model/
+
+# Logs & Temporary Files
+*.log
+test_*.py
+debug_*.py
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
