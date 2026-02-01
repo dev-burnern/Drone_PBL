@@ -1,0 +1,15 @@
+# AI Tracker Dependencies
+
+# Core
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# AI/ML (YOLOv8 + OpenVINO)
+ultralytics>=8.0.0
+openvino>=2023.0.0
+
+# Joystick (optional)
+pygame>=2.5.0
+
+# Development
+pytest>=7.0.0
